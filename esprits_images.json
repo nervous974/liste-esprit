@@ -398,5 +398,157 @@
     "image": "https://spritelocker.com/sprites/c7s4/spookydash_basic.webp",
     "released": true,
     "season": "Chapitre 7 - Saison 4"
+  },
+  {
+    "nom": "Miel",
+    "nom_officiel": "HONEY",
+    "slug_source": "c7s4/honey",
+    "image": "https://spritelocker.com/sprites/c7s4/honey_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Saison 4"
+  },
+  {
+    "nom": "One Wish Willow",
+    "nom_officiel": "ONE WISH WILLOW",
+    "slug_source": "c7s4/onewishwillow",
+    "image": "https://spritelocker.com/sprites/c7s4/onewishwillow_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Saison 4"
+  },
+  {
+    "nom": "Halfpeel'd",
+    "nom_officiel": "HALFPEELD",
+    "slug_source": "c7ms/halfpeeld",
+    "image": "https://spritelocker.com/sprites/c7ms/halfpeeld_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Re-Pete",
+    "nom_officiel": "REPETE",
+    "slug_source": "c7ms/repete",
+    "image": "https://spritelocker.com/sprites/c7ms/repete_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Barry O'Fish",
+    "nom_officiel": "BARRYO FISH",
+    "slug_source": "c7ms/barryofish",
+    "image": "https://spritelocker.com/sprites/c7ms/barryofish_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Exmarks",
+    "nom_officiel": "EXMARKS",
+    "slug_source": "c7ms/exmarks",
+    "image": "https://spritelocker.com/sprites/c7ms/exmarks_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Plundarrgh",
+    "nom_officiel": "PLUNDARRGH",
+    "slug_source": "c7ms/plundarrgh",
+    "image": "https://spritelocker.com/sprites/c7ms/plundarrgh_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Chester",
+    "nom_officiel": "CHESTER",
+    "slug_source": "c7ms/chester",
+    "image": "https://spritelocker.com/sprites/c7ms/chester_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Wayfinder",
+    "nom_officiel": "WAYFINDER",
+    "slug_source": "c7ms/wayfinder",
+    "image": "https://spritelocker.com/sprites/c7ms/wayfinder_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Kelper",
+    "nom_officiel": "KELPER",
+    "slug_source": "c7ms/kelper",
+    "image": "https://spritelocker.com/sprites/c7ms/kelper_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Lil' Squibbly",
+    "nom_officiel": "LIL SQUIBBLY",
+    "slug_source": "c7ms/lilsquibbly",
+    "image": "https://spritelocker.com/sprites/c7ms/lilsquibbly_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Lil' Flacko",
+    "nom_officiel": "LIL FLACKO",
+    "slug_source": "c7ms/lilflacko",
+    "image": "https://spritelocker.com/sprites/c7ms/lilflacko_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Sweet Dreams",
+    "nom_officiel": "SWEET DREAMS",
+    "slug_source": "c7ms/sweetdreams",
+    "image": "https://spritelocker.com/sprites/c7ms/sweetdreams_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Transponder Snail",
+    "nom_officiel": "TRANSPONDER SNAIL",
+    "slug_source": "c7ms/transpondersnail",
+    "image": "https://spritelocker.com/sprites/c7ms/transpondersnail_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Lil' Uzi Vert Jr.",
+    "nom_officiel": "LIL UZI VERT JR",
+    "slug_source": "c7ms/liluzivertjr",
+    "image": "https://spritelocker.com/sprites/c7ms/liluzivertjr_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Zee",
+    "nom_officiel": "ZEE",
+    "slug_source": "c7ms/zee",
+    "image": "https://spritelocker.com/sprites/c7ms/zee_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Mini Miku",
+    "nom_officiel": "MINI MIKU",
+    "slug_source": "c7ms/minimiku",
+    "image": "https://spritelocker.com/sprites/c7ms/minimiku_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Squiplash",
+    "nom_officiel": "SQUIPLASH",
+    "slug_source": "c7ms/squiplash",
+    "image": "https://spritelocker.com/sprites/c7ms/squiplash_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Sir Oscar the Second",
+    "nom_officiel": "SIR OSCAR THE SECOND",
+    "slug_source": "c7ms/siroscarthesecond",
+    "image": "https://spritelocker.com/sprites/c7ms/siroscarthesecond_basic.webp",
+    "released": true,
+    "season": "Chapitre 7 - Treasure Hunters"
   }
 ]

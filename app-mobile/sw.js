@@ -1,4 +1,4 @@
-const CACHE = "esprits-fn-v7-season-totals";
+const CACHE = "esprits-fn-v12-variantes";
 const ASSETS = [
   "./",
   "./index.html",

@@ -223,6 +223,139 @@ const SPRITES = [
     slug: "c7s4/spookydash",
     season: "Chapitre 7 - Saison 4",
   },
+  {
+    id: "HONEY",
+    nom: "Miel",
+    rarity: "Epic",
+    slug: "c7s4/honey",
+    season: "Chapitre 7 - Saison 4",
+  },
+  {
+    id: "ONEWISHWILLOW",
+    nom: "One Wish Willow",
+    rarity: "Mythic",
+    slug: "c7s4/onewishwillow",
+    season: "Chapitre 7 - Saison 4",
+  },
+  {
+    id: "HALFPEELD",
+    nom: "Halfpeel'd",
+    rarity: "Rare",
+    slug: "c7ms/halfpeeld",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "REPETE",
+    nom: "Re-Pete",
+    rarity: "Rare",
+    slug: "c7ms/repete",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "BARRYO_FISH",
+    nom: "Barry O'Fish",
+    rarity: "Rare",
+    slug: "c7ms/barryofish",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "EXMARKS",
+    nom: "Exmarks",
+    rarity: "Epic",
+    slug: "c7ms/exmarks",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "PLUNDARRGH",
+    nom: "Plundarrgh",
+    rarity: "Mythic",
+    slug: "c7ms/plundarrgh",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "CHESTER",
+    nom: "Chester",
+    rarity: "Epic",
+    slug: "c7ms/chester",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "WAYFINDER",
+    nom: "Wayfinder",
+    rarity: "Rare",
+    slug: "c7ms/wayfinder",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "KELPER",
+    nom: "Kelper",
+    rarity: "Epic",
+    slug: "c7ms/kelper",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "LILSQIBBLY",
+    nom: "Lil' Squibbly",
+    rarity: "Epic",
+    slug: "c7ms/lilsquibbly",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "LILFLACKO",
+    nom: "Lil' Flacko",
+    rarity: "Legendary",
+    slug: "c7ms/lilflacko",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "SWEETDREAMS",
+    nom: "Sweet Dreams",
+    rarity: "Mythic",
+    slug: "c7ms/sweetdreams",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "TRANSPONDERSNAIL",
+    nom: "Transponder Snail",
+    rarity: "Legendary",
+    slug: "c7ms/transpondersnail",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "LILUZIVERTJR",
+    nom: "Lil' Uzi Vert Jr.",
+    rarity: "Legendary",
+    slug: "c7ms/liluzivertjr",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "ZEE",
+    nom: "Zee",
+    rarity: "Mythic",
+    slug: "c7ms/zee",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "MINIMIKU",
+    nom: "Mini Miku",
+    rarity: "Mythic",
+    slug: "c7ms/minimiku",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "SQUIPLASH",
+    nom: "Squiplash",
+    rarity: "Epic",
+    slug: "c7ms/squiplash",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
+  {
+    id: "SIROSCAR",
+    nom: "Sir Oscar the Second",
+    rarity: "Legendary",
+    slug: "c7ms/siroscarthesecond",
+    season: "Chapitre 7 - Treasure Hunters",
+  },
 ];
 
 const VARIANTS_BY_ID = {
@@ -267,6 +400,7 @@ const VARIANTS_BY_ID = {
     "LOOTHACKER",
     "BOUNTYHUNTER",
     "TRICKTREAT",
+    "QUACK",
   ],
   ADVENTURE: [
     "NORMAL",
@@ -275,6 +409,7 @@ const VARIANTS_BY_ID = {
     "LOOTHACKER",
     "BOUNTYHUNTER",
     "TRICKTREAT",
+    "QUACK",
   ],
   "8BIT": [
     "NORMAL",
@@ -291,6 +426,7 @@ const VARIANTS_BY_ID = {
     "LOOTHACKER",
     "BOUNTYHUNTER",
     "TRICKTREAT",
+    "QUACK",
   ],
   STORMSCOUT: [
     "NORMAL",
@@ -444,6 +580,7 @@ const VARIANTS_BY_ID = {
     "LOOTHACKER",
     "BOUNTYHUNTER",
     "TRICKTREAT",
+    "QUACK",
   ],
   SPOOKYDASH: [
     "NORMAL",
@@ -452,7 +589,41 @@ const VARIANTS_BY_ID = {
     "LOOTHACKER",
     "BOUNTYHUNTER",
     "TRICKTREAT",
+    "QUACK",
   ],
+  HONEY: [
+    "NORMAL",
+    "GOLD",
+    "CHEATMASTER",
+    "LOOTHACKER",
+    "BOUNTYHUNTER",
+    "TRICKTREAT",
+  ],
+  ONEWISHWILLOW: [
+    "NORMAL",
+    "GOLD",
+    "CHEATMASTER",
+    "LOOTHACKER",
+    "BOUNTYHUNTER",
+    "TRICKTREAT",
+  ],
+  HALFPEELD: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  REPETE: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  BARRYO_FISH: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  EXMARKS: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  PLUNDARRGH: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  CHESTER: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  WAYFINDER: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  KELPER: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  LILSQIBBLY: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  LILFLACKO: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  SWEETDREAMS: ["NORMAL"],
+  TRANSPONDERSNAIL: ["NORMAL"],
+  LILUZIVERTJR: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  ZEE: ["NORMAL"],
+  MINIMIKU: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  SQUIPLASH: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  SIROSCAR: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
 };
 
 const VARIANT_LABEL = {
@@ -468,6 +639,8 @@ const VARIANT_LABEL = {
   LOOTHACKER: "Loot Hacker",
   BOUNTYHUNTER: "Bounty Hunter",
   TRICKTREAT: "Un bonbon ou un sort",
+  FORTUNE: "Fortune",
+  CURSED: "Maudit",
 };
 
 // Suffixes réels des images (certains diffèrent du nom de variante)
@@ -484,6 +657,8 @@ const VARIANT_SUFFIX = {
   LOOTHACKER: "loothacker",
   BOUNTYHUNTER: "bountyhunter",
   TRICKTREAT: "tricktreat",
+  FORTUNE: "jeweled",
+  CURSED: "cursed",
 };
 
 // Corrections spécifiques (slug+variant → suffixe réel)
@@ -491,12 +666,50 @@ const SUFFIX_OVERRIDES = {
   air_HOLOFOIL: "holo",
   ghost_HOLOFOIL: "holo",
   duck_HOLOFOIL: "holo",
+  "c7ms/halfpeeld_GOLD": "liquidgold",
+  "c7ms/repete_GOLD": "liquidgold",
+  "c7ms/barryofish_GOLD": "liquidgold",
+  "c7ms/exmarks_GOLD": "liquidgold",
+  "c7ms/plundarrgh_GOLD": "liquidgold",
+  "c7ms/chester_GOLD": "liquidgold",
+  "c7ms/wayfinder_GOLD": "liquidgold",
+  "c7ms/kelper_GOLD": "liquidgold",
+  "c7ms/lilsquibbly_GOLD": "liquidgold",
+  "c7ms/lilflacko_GOLD": "liquidgold",
+  "c7ms/liluzivertjr_GOLD": "liquidgold",
+  "c7ms/minimiku_GOLD": "liquidgold",
+  "c7ms/squiplash_GOLD": "liquidgold",
+  "c7ms/siroscarthesecond_GOLD": "liquidgold",
 };
 
-function imgUrl(slug, variant) {
+function imgUrl(slug, variant, imageUrl) {
+  if (imageUrl) return imageUrl;
+  if (!slug) return "";
   const key = `${slug}_${variant}`;
   const suffix = SUFFIX_OVERRIDES[key] ?? VARIANT_SUFFIX[variant] ?? "basic";
   return `https://spritelocker.com/sprites/${slug}_${suffix}.webp`;
+}
+
+function spriteImage(url, imageClass, placeholderClass, alt, placeholderText) {
+  if (!url) {
+    const placeholder = document.createElement("div");
+    placeholder.className = placeholderClass;
+    placeholder.textContent = placeholderText;
+    return placeholder;
+  }
+
+  const image = document.createElement("img");
+  image.className = imageClass;
+  image.alt = alt;
+  image.loading = "lazy";
+  image.src = url;
+  image.onerror = function () {
+    const placeholder = document.createElement("div");
+    placeholder.className = placeholderClass;
+    placeholder.textContent = placeholderText;
+    this.replaceWith(placeholder);
+  };
+  return image;
 }
 
 // ── État ─────────────────────────────────────────────────────
@@ -694,18 +907,14 @@ function render() {
     header.className = "group-header";
 
     // Avatar (image Normal)
-    const avatarUrl = imgUrl(sp.slug, "NORMAL");
-    const avatarImg = document.createElement("img");
-    avatarImg.className = "group-avatar";
-    avatarImg.alt = sp.nom;
-    avatarImg.loading = "lazy";
-    avatarImg.src = avatarUrl;
-    avatarImg.onerror = function () {
-      const ph = document.createElement("div");
-      ph.className = "group-avatar-placeholder";
-      ph.textContent = sp.nom.slice(0, 3).toUpperCase();
-      this.replaceWith(ph);
-    };
+    const avatarUrl = imgUrl(sp.slug, "NORMAL", sp.image);
+    const avatarImg = spriteImage(
+      avatarUrl,
+      "group-avatar",
+      "group-avatar-placeholder",
+      sp.nom,
+      sp.nom.slice(0, 3).toUpperCase(),
+    );
 
     const info = document.createElement("div");
     info.className = "group-info";
@@ -765,18 +974,14 @@ function render() {
         (state.mastered[key] ? " mastered" : "");
 
       // Mini image
-      const vUrl = imgUrl(sp.slug, variant);
-      const vImg = document.createElement("img");
-      vImg.className = "variant-icon";
-      vImg.alt = VARIANT_LABEL[variant];
-      vImg.loading = "lazy";
-      vImg.src = vUrl;
-      vImg.onerror = function () {
-        const ph = document.createElement("div");
-        ph.className = "variant-icon-placeholder";
-        ph.textContent = (VARIANT_LABEL[variant] || "?").slice(0, 2);
-        this.replaceWith(ph);
-      };
+      const vUrl = imgUrl(sp.slug, variant, sp.image);
+      const vImg = spriteImage(
+        vUrl,
+        "variant-icon",
+        "variant-icon-placeholder",
+        VARIANT_LABEL[variant],
+        (VARIANT_LABEL[variant] || "?").slice(0, 2),
+      );
 
       const lbl = document.createElement("span");
       lbl.className = "variant-label";

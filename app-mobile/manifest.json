@@ -1,7 +1,7 @@
 {
   "name": "Tracker Esprits Fortnite",
   "short_name": "Esprits FN",
-  "description": "Suivi de collection des 109 esprits Fortnite",
+  "description": "Suivi de collection des 69 esprits Fortnite et de leurs variantes",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#141414",

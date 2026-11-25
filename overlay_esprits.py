@@ -20,7 +20,11 @@ STATE_FILE = os.path.join(BASE_DIR, "etat_esprits.json")
 MASTERED_STATE_FILE = os.path.join(BASE_DIR, "etat_esprits_maitrise.json")
 SPIRIT_IMAGES_FILE = os.path.join(BASE_DIR, "esprits_images.json")
 IMAGE_CACHE_DIR = os.path.join(BASE_DIR, "cache_esprits")
-ACTIVE_SEASON = "Chapitre 7 - Saison 4"
+ACTIVE_SEASONS = (
+    "Chapitre 7 - Saison 3",
+    "Chapitre 7 - Saison 4",
+    "Chapitre 7 - Treasure Hunters",
+)
 
 VARIANT_META = {
     "NORMAL": {"label": "Normal", "suffix": "basic"},
@@ -31,10 +35,12 @@ VARIANT_META = {
     "HOLOFOIL": {"label": "Holographique", "suffix": "holofoil"},
     "CUBE": {"label": "Cube", "suffix": "cube"},
     "QUACK": {"label": "Coin-coin", "suffix": "quack"},
+    "CURSED": {"label": "Maudit", "suffix": "cursed"},
     "CHEATMASTER": {"label": "Cheat Master", "suffix": "cheatmaster"},
     "LOOTHACKER": {"label": "Loot Hacker", "suffix": "loothacker"},
     "BOUNTYHUNTER": {"label": "Bounty Hunter", "suffix": "bountyhunter"},
     "TRICKTREAT": {"label": "Un bonbon ou un sort", "suffix": "tricktreat"},
+    "FORTUNE": {"label": "Fortune", "suffix": "jeweled"},
 }
 
 RARITY_BY_OFFICIAL = {
@@ -88,6 +94,25 @@ RARITY_BY_OFFICIAL = {
     "BLINKY": "Legendary",
     "CROWN": "Mythic",
     "KLOMBO": "Mythic",
+    "HONEY": "Epic",
+    "ONE WISH WILLOW": "Mythic",
+    "HALFPEELD": "Rare",
+    "REPETE": "Rare",
+    "BARRYO FISH": "Rare",
+    "EXMARKS": "Epic",
+    "PLUNDARRGH": "Mythic",
+    "CHESTER": "Epic",
+    "WAYFINDER": "Rare",
+    "KELPER": "Epic",
+    "LIL SQUIBBLY": "Epic",
+    "LIL FLACKO": "Legendary",
+    "SWEET DREAMS": "Mythic",
+    "TRANSPONDER SNAIL": "Legendary",
+    "LIL UZI VERT JR": "Legendary",
+    "ZEE": "Mythic",
+    "MINI MIKU": "Mythic",
+    "SQUIPLASH": "Epic",
+    "SIR OSCAR THE SECOND": "Legendary",
 }
 
 RARITY_ORDER = {"Rare": 0, "Epic": 1, "Legendary": 2, "Mythic": 3}
@@ -109,14 +134,28 @@ VARIANT_SUFFIX_OVERRIDES = {
     ("AIR", "HOLOFOIL"): "holo",
     ("GHOST", "HOLOFOIL"): "holo",
     ("DUCK", "HOLOFOIL"): "holo",
+    ("HALFPEELD", "GOLD"): "liquidgold",
+    ("REPETE", "GOLD"): "liquidgold",
+    ("BARRYO FISH", "GOLD"): "liquidgold",
+    ("EXMARKS", "GOLD"): "liquidgold",
+    ("PLUNDARRGH", "GOLD"): "liquidgold",
+    ("CHESTER", "GOLD"): "liquidgold",
+    ("WAYFINDER", "GOLD"): "liquidgold",
+    ("KELPER", "GOLD"): "liquidgold",
+    ("LIL SQUIBBLY", "GOLD"): "liquidgold",
+    ("LIL FLACKO", "GOLD"): "liquidgold",
+    ("LIL UZI VERT JR", "GOLD"): "liquidgold",
+    ("MINI MIKU", "GOLD"): "liquidgold",
+    ("SQUIPLASH", "GOLD"): "liquidgold",
+    ("SIR OSCAR THE SECOND", "GOLD"): "liquidgold",
 }
 
 # Liste derivee des donnees source pour obtenir exactement les entrees publiees.
 CURRENT_SEASON_VARIANTS = {
-    "BUSH": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
-    "ADVENTURE": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
+    "BUSH": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT", "QUACK"],
+    "ADVENTURE": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT", "QUACK"],
     "8-BIT": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
-    "JONESY": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
+    "JONESY": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT", "QUACK"],
     "STORM SCOUT": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
     "MEGA MAN": ["NORMAL"],
     "ONIGIRI": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
@@ -132,12 +171,31 @@ CURRENT_SEASON_VARIANTS = {
     "CRASH BANDICOOT": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
     "BLINKY": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
     "CROWN": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
-    "KLOMBO": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
+    "KLOMBO": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT", "QUACK"],
     "BIRTHDAY": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
     "DUMPSTER DIVE": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
     "THE DEER": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
     "VAMPIRE": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
-    "SPOOKY DASH": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
+    "SPOOKY DASH": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT", "QUACK"],
+    "HONEY": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
+    "ONE WISH WILLOW": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER", "TRICKTREAT"],
+    "HALFPEELD": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "REPETE": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "BARRYO FISH": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "EXMARKS": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "PLUNDARRGH": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "CHESTER": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "WAYFINDER": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "KELPER": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "LIL UZI VERT JR": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "ZEE": ["NORMAL"],
+    "MINI MIKU": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "SQUIPLASH": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "LIL SQUIBBLY": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "LIL FLACKO": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "SWEET DREAMS": ["NORMAL"],
+    "TRANSPONDER SNAIL": ["NORMAL"],
+    "SIR OSCAR THE SECOND": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
 }
 
 SPRITE_VARIANTS_BY_OFFICIAL = {
@@ -187,6 +245,8 @@ SPRITE_VARIANTS_BY_OFFICIAL = {
     "BLINKY": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER"],
     "CROWN": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER"],
     "KLOMBO": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER"],
+    "HONEY": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER"],
+    "ONE WISH WILLOW": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER"],
 }
 
 # Tu peux modifier cette liste dans esprits.txt (un nom par ligne).
@@ -216,6 +276,25 @@ DEFAULT_SPIRITS = [
     "Couronne",
     "Klombo",
     "Ruée spectrale",
+    "Miel",
+    "One Wish Willow",
+    "Halfpeel'd",
+    "Re-Pete",
+    "Barry O'Fish",
+    "Exmarks",
+    "Plundarrgh",
+    "Chester",
+    "Wayfinder",
+    "Kelper",
+    "Lil' Squibbly",
+    "Lil' Flacko",
+    "Sweet Dreams",
+    "Transponder Snail",
+    "Lil' Uzi Vert Jr.",
+    "Zee",
+    "Mini Miku",
+    "Squiplash",
+    "Sir Oscar the Second",
 ]
 
 
@@ -314,8 +393,7 @@ def load_spirit_images_map():
         if not isinstance(item, dict):
             continue
         name = str(item.get("nom", "")).strip()
-        image_url = str(item.get("image", "")).strip()
-        if name and image_url:
+        if name:
             result[name] = item
     return result
 
@@ -324,7 +402,7 @@ def build_spirit_entries(images_map):
     entries = []
 
     for site_index, (_, item) in enumerate(images_map.items()):
-        if item.get("season") != ACTIVE_SEASON or not bool(item.get("released", True)):
+        if item.get("season") not in ACTIVE_SEASONS or not bool(item.get("released", True)):
             continue
 
         base_name = str(item.get("nom", "")).strip()
@@ -332,10 +410,10 @@ def build_spirit_entries(images_map):
         image_url = str(item.get("image", "")).strip()
         slug = str(item.get("slug_source", "")).strip()
         season = str(item.get("season", "Chapitre 7 - Saison 3")).strip()
-        if not base_name or not official or not image_url:
+        if not base_name or not official:
             continue
 
-        variants = CURRENT_SEASON_VARIANTS.get(official, ["NORMAL"])
+        variants = CURRENT_SEASON_VARIANTS.get(official) or SPRITE_VARIANTS_BY_OFFICIAL.get(official, ["NORMAL"])
         for variant in variants:
             meta = VARIANT_META.get(variant)
             if meta is None:
@@ -1061,7 +1139,7 @@ class SpiritOverlayApp:
         seasons = {}
         for name in self.spirit_names:
             entry = self.entry_by_name.get(name, {})
-            season = str(entry.get("season", ACTIVE_SEASON)).strip()
+            season = str(entry.get("season", ACTIVE_SEASONS[0])).strip()
             chapter, separator, season_label = season.partition(" - ")
             if not separator:
                 chapter = season
