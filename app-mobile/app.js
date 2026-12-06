@@ -356,6 +356,76 @@ const SPRITES = [
     slug: "c7ms/siroscarthesecond",
     season: "Chapitre 7 - Treasure Hunters",
   },
+  {
+    id: "FIN",
+    nom: "Fin",
+    rarity: "Mythic",
+    slug: "c8s1/fin",
+    season: "Chapitre 6 - Infinite",
+  },
+  {
+    id: "NOX",
+    nom: "Nox",
+    rarity: "Legendary",
+    slug: "c8s1/nox",
+    season: "Chapitre 6 - Infinite",
+  },
+  {
+    id: "STITCHUP",
+    nom: "Stitchup",
+    rarity: "Epic",
+    slug: "c8s1/stitchup",
+    season: "Chapitre 6 - Infinite",
+  },
+  {
+    id: "FIXEM",
+    nom: "Fixem",
+    rarity: "Epic",
+    slug: "c8s1/fixem",
+    season: "Chapitre 6 - Infinite",
+  },
+  {
+    id: "DIRK",
+    nom: "Dirk",
+    rarity: "Legendary",
+    slug: "c8s1/dirk",
+    season: "Chapitre 6 - Infinite",
+  },
+  {
+    id: "MADDIVAL",
+    nom: "Maddival",
+    rarity: "Epic",
+    slug: "c8s1/maddival",
+    season: "Chapitre 6 - Infinite",
+  },
+  {
+    id: "SPECKS",
+    nom: "Specks",
+    rarity: "Rare",
+    slug: "c8s1/specks",
+    season: "Chapitre 6 - Infinite",
+  },
+  {
+    id: "BURDIE",
+    nom: "Burdie",
+    rarity: "Epic",
+    slug: "c8s1/burdie",
+    season: "Chapitre 6 - Infinite",
+  },
+  {
+    id: "DURRRY",
+    nom: "Durrry",
+    rarity: "Epic",
+    slug: "c8s1/durrry",
+    season: "Chapitre 6 - Infinite",
+  },
+  {
+    id: "CAMMO",
+    nom: "Cammo",
+    rarity: "Legendary",
+    slug: "c8s1/cammo",
+    season: "Chapitre 6 - Infinite",
+  },
 ];
 
 const VARIANTS_BY_ID = {
@@ -624,6 +694,16 @@ const VARIANTS_BY_ID = {
   MINIMIKU: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
   SQUIPLASH: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
   SIROSCAR: ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+  FIN: ["NORMAL", "INFINITE"],
+  NOX: ["NORMAL", "INFINITE"],
+  STITCHUP: ["NORMAL", "INFINITE"],
+  FIXEM: ["NORMAL", "INFINITE"],
+  DIRK: ["NORMAL", "INFINITE"],
+  MADDIVAL: ["NORMAL", "INFINITE"],
+  SPECKS: ["NORMAL", "INFINITE"],
+  BURDIE: ["NORMAL", "INFINITE"],
+  DURRRY: ["NORMAL", "INFINITE"],
+  CAMMO: ["NORMAL", "INFINITE"],
 };
 
 const VARIANT_LABEL = {
@@ -641,6 +721,7 @@ const VARIANT_LABEL = {
   TRICKTREAT: "Un bonbon ou un sort",
   FORTUNE: "Fortune",
   CURSED: "Maudit",
+  INFINITE: "Infini",
 };
 
 // Suffixes réels des images (certains diffèrent du nom de variante)
@@ -659,6 +740,7 @@ const VARIANT_SUFFIX = {
   TRICKTREAT: "tricktreat",
   FORTUNE: "jeweled",
   CURSED: "cursed",
+  INFINITE: "infinite",
 };
 
 // Corrections spécifiques (slug+variant → suffixe réel)
@@ -763,6 +845,7 @@ let state = loadState();
 let activeFilter = "all";
 let activeRarity = null;
 let allGroupsCollapsed = false;
+let activeTab = "all";
 const collapsedSeasons = new Set();
 
 const listEl = document.getElementById("sprite-list");

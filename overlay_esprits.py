@@ -24,6 +24,7 @@ ACTIVE_SEASONS = (
     "Chapitre 7 - Saison 3",
     "Chapitre 7 - Saison 4",
     "Chapitre 7 - Treasure Hunters",
+    "Chapitre 6 - Infinite",
 )
 
 VARIANT_META = {
@@ -41,6 +42,7 @@ VARIANT_META = {
     "BOUNTYHUNTER": {"label": "Bounty Hunter", "suffix": "bountyhunter"},
     "TRICKTREAT": {"label": "Un bonbon ou un sort", "suffix": "tricktreat"},
     "FORTUNE": {"label": "Fortune", "suffix": "jeweled"},
+    "INFINITE": {"label": "Infini", "suffix": "infinite"},
 }
 
 RARITY_BY_OFFICIAL = {
@@ -113,6 +115,16 @@ RARITY_BY_OFFICIAL = {
     "MINI MIKU": "Mythic",
     "SQUIPLASH": "Epic",
     "SIR OSCAR THE SECOND": "Legendary",
+    "FIN": "Mythic",
+    "NOX": "Legendary",
+    "STITCHUP": "Epic",
+    "FIXEM": "Epic",
+    "DIRK": "Legendary",
+    "MADDIVAL": "Epic",
+    "SPECKS": "Rare",
+    "BURDIE": "Epic",
+    "DURRRY": "Epic",
+    "CAMMO": "Legendary",
 }
 
 RARITY_ORDER = {"Rare": 0, "Epic": 1, "Legendary": 2, "Mythic": 3}
@@ -196,6 +208,16 @@ CURRENT_SEASON_VARIANTS = {
     "SWEET DREAMS": ["NORMAL"],
     "TRANSPONDER SNAIL": ["NORMAL"],
     "SIR OSCAR THE SECOND": ["NORMAL", "CURSED", "FORTUNE", "GOLD"],
+    "FIN": ["NORMAL", "INFINITE"],
+    "NOX": ["NORMAL", "INFINITE"],
+    "STITCHUP": ["NORMAL", "INFINITE"],
+    "FIXEM": ["NORMAL", "INFINITE"],
+    "DIRK": ["NORMAL", "INFINITE"],
+    "MADDIVAL": ["NORMAL", "INFINITE"],
+    "SPECKS": ["NORMAL", "INFINITE"],
+    "BURDIE": ["NORMAL", "INFINITE"],
+    "DURRRY": ["NORMAL", "INFINITE"],
+    "CAMMO": ["NORMAL", "INFINITE"],
 }
 
 SPRITE_VARIANTS_BY_OFFICIAL = {
@@ -247,6 +269,16 @@ SPRITE_VARIANTS_BY_OFFICIAL = {
     "KLOMBO": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER"],
     "HONEY": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER"],
     "ONE WISH WILLOW": ["NORMAL", "GOLD", "CHEATMASTER", "LOOTHACKER", "BOUNTYHUNTER"],
+    "FIN": ["NORMAL", "INFINITE"],
+    "NOX": ["NORMAL", "INFINITE"],
+    "STITCHUP": ["NORMAL", "INFINITE"],
+    "FIXEM": ["NORMAL", "INFINITE"],
+    "DIRK": ["NORMAL", "INFINITE"],
+    "MADDIVAL": ["NORMAL", "INFINITE"],
+    "SPECKS": ["NORMAL", "INFINITE"],
+    "BURDIE": ["NORMAL", "INFINITE"],
+    "DURRRY": ["NORMAL", "INFINITE"],
+    "CAMMO": ["NORMAL", "INFINITE"],
 }
 
 # Tu peux modifier cette liste dans esprits.txt (un nom par ligne).
@@ -295,6 +327,16 @@ DEFAULT_SPIRITS = [
     "Mini Miku",
     "Squiplash",
     "Sir Oscar the Second",
+    "Fin",
+    "Nox",
+    "Stitchup",
+    "Fixem",
+    "Dirk",
+    "Maddival",
+    "Specks",
+    "Burdie",
+    "Durrry",
+    "Cammo",
 ]
 
 
@@ -558,7 +600,7 @@ class SpiritOverlayApp:
 
         self.filter_buttons = {}
 
-        for key, label in (("all", "Tous"), ("owned", "Obtenus"), ("missing", "Manquants")):
+        for key, label in (("all", "Tous"), ("owned", "Obtenus"), ("missing", "Manquants"), ("infinite", "Infini")):
             btn = tk.Button(
                 filter_line,
                 text=label,
@@ -1185,6 +1227,9 @@ class SpiritOverlayApp:
                     filter_ok = is_owned
                 elif self.active_filter == "missing":
                     filter_ok = not is_owned
+                elif self.active_filter == "infinite":
+                    variant = entry.get("variant", "")
+                    filter_ok = variant == "INFINITE"
 
                 is_visible = is_match and filter_ok and rarity_ok
 
