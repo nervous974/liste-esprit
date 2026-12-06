@@ -550,5 +550,85 @@
     "image": "https://spritelocker.com/sprites/c7ms/siroscarthesecond_basic.webp",
     "released": true,
     "season": "Chapitre 7 - Treasure Hunters"
+  },
+  {
+    "nom": "Fin",
+    "nom_officiel": "FIN",
+    "slug_source": "infinite/fin",
+    "image": "https://spritelocker.com/sprites/infinite/fin_basic.webp",
+    "released": true,
+    "season": "Chapitre 6 - Infinite"
+  },
+  {
+    "nom": "Nox",
+    "nom_officiel": "NOX",
+    "slug_source": "infinite/nox",
+    "image": "https://spritelocker.com/sprites/infinite/nox_basic.webp",
+    "released": true,
+    "season": "Chapitre 6 - Infinite"
+  },
+  {
+    "nom": "Stitchup",
+    "nom_officiel": "STITCHUP",
+    "slug_source": "infinite/stitchup",
+    "image": "https://spritelocker.com/sprites/infinite/stitchup_basic.webp",
+    "released": true,
+    "season": "Chapitre 6 - Infinite"
+  },
+  {
+    "nom": "Fixem",
+    "nom_officiel": "FIXEM",
+    "slug_source": "infinite/fixem",
+    "image": "https://spritelocker.com/sprites/infinite/fixem_basic.webp",
+    "released": true,
+    "season": "Chapitre 6 - Infinite"
+  },
+  {
+    "nom": "Dirk",
+    "nom_officiel": "DIRK",
+    "slug_source": "infinite/dirk",
+    "image": "https://spritelocker.com/sprites/infinite/dirk_basic.webp",
+    "released": true,
+    "season": "Chapitre 6 - Infinite"
+  },
+  {
+    "nom": "Maddival",
+    "nom_officiel": "MADDIVAL",
+    "slug_source": "infinite/maddival",
+    "image": "https://spritelocker.com/sprites/infinite/maddival_basic.webp",
+    "released": true,
+    "season": "Chapitre 6 - Infinite"
+  },
+  {
+    "nom": "Specks",
+    "nom_officiel": "SPECKS",
+    "slug_source": "infinite/specks",
+    "image": "https://spritelocker.com/sprites/infinite/specks_basic.webp",
+    "released": true,
+    "season": "Chapitre 6 - Infinite"
+  },
+  {
+    "nom": "Burdie",
+    "nom_officiel": "BURDIE",
+    "slug_source": "infinite/burdie",
+    "image": "https://spritelocker.com/sprites/infinite/burdie_basic.webp",
+    "released": true,
+    "season": "Chapitre 6 - Infinite"
+  },
+  {
+    "nom": "Durrry",
+    "nom_officiel": "DURRRY",
+    "slug_source": "infinite/durrry",
+    "image": "https://spritelocker.com/sprites/infinite/durrry_basic.webp",
+    "released": true,
+    "season": "Chapitre 6 - Infinite"
+  },
+  {
+    "nom": "Cammo",
+    "nom_officiel": "CAMMO",
+    "slug_source": "infinite/cammo",
+    "image": "https://spritelocker.com/sprites/infinite/cammo_basic.webp",
+    "released": true,
+    "season": "Chapitre 6 - Infinite"
   }
 ]
